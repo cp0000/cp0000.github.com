@@ -6,7 +6,16 @@
     <description>Recent content on CP0000 - 一只特立独行的猪</description>
     <generator>Hugo -- gohugo.io</generator>
     <copyright>CP0000</copyright>
-    <lastBuildDate>Mon, 28 Jul 2025 19:20:46 +0800</lastBuildDate><atom:link href="https://cp0000.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 22 Dec 2025 00:05:32 +0800</lastBuildDate><atom:link href="https://cp0000.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>37</title>
+      <link>https://cp0000.github.io/posts/37/</link>
+      <pubDate>Mon, 22 Dec 2025 00:05:32 +0800</pubDate>
+      
+      <guid>https://cp0000.github.io/posts/37/</guid>
+      <description>十年 我的第一篇关于生日的文章是2015年写的，那年27岁，今年是2025年，10年过去了。10年中，我每年过生日会写一篇以年纪数字为文件名的</description>
+    </item>
+    
     <item>
       <title>Review FLUX.1 Kontext</title>
       <link>https://cp0000.github.io/posts/review_kontext/</link>
@@ -176,15 +185,6 @@
       
       <guid>https://cp0000.github.io/posts/review_imagen/</guid>
       <description>Review Imagen 本文是对论文 Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding 的简介 Imagen 是 Google 在22年5月发表的一篇关于文生图任务的论文。其主体框架基于 Diffusion 模型。和其他文生图（比如 DALLE-</description>
-    </item>
-    
-    <item>
-      <title>文生图扩散模型</title>
-      <link>https://cp0000.github.io/posts/text-to-image-diffusion-survey/</link>
-      <pubDate>Tue, 09 May 2023 15:58:14 +0800</pubDate>
-      
-      <guid>https://cp0000.github.io/posts/text-to-image-diffusion-survey/</guid>
-      <description>Text-to-image Diffusion Models in Generative AI: A Survey 本文是关于 Text-to-image Diffusion Models in Generative AI:A Survey 的翻译和摘要。 自2021年2月 OpenAI 推出 DALL- E 之后，文生图进入了AI研究人员和大众的视野。伴随着22年 DALL-E 2</description>
     </item>
     
   </channel>
