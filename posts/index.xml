@@ -6,7 +6,16 @@
     <description>Recent content in Posts on CP0000 - 一只特立独行的猪</description>
     <generator>Hugo -- gohugo.io</generator>
     <copyright>CP0000</copyright>
-    <lastBuildDate>Sat, 23 May 2026 21:39:35 +0800</lastBuildDate><atom:link href="https://cp0000.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 19 Sep 2026 00:05:59 +0800</lastBuildDate><atom:link href="https://cp0000.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026 秋</title>
+      <link>https://cp0000.github.io/posts/2026_autumn/</link>
+      <pubDate>Sat, 19 Sep 2026 00:05:59 +0800</pubDate>
+      
+      <guid>https://cp0000.github.io/posts/2026_autumn/</guid>
+      <description>今年的夏天很短，中间穿插着两场台风让整个夏天没热几天，然后到了9月份，天气就突然凉下来，秋天来了。不过今天有点例外，下午下了一场秋天很少见的</description>
+    </item>
+    
     <item>
       <title>Arsenal Are Champions</title>
       <link>https://cp0000.github.io/posts/arsenal_are_champions/</link>
@@ -176,15 +185,6 @@
       
       <guid>https://cp0000.github.io/posts/review_sdxl/</guid>
       <description>前言 这是一篇关于 **SDXL: Improving Latent Diffusion Models for High-Resolution Image Synthesis 技术报告的中文翻译。 SDXL 是 Stability AI 继 SD 1.5， SD 2.0 之后发布的一个新的文生图模型。目前该模型在 reddit 上讨论还是蛮热烈的</description>
-    </item>
-    
-    <item>
-      <title>文生图 Imagen 扩散模型简介</title>
-      <link>https://cp0000.github.io/posts/review_imagen/</link>
-      <pubDate>Thu, 01 Jun 2023 20:17:11 +0800</pubDate>
-      
-      <guid>https://cp0000.github.io/posts/review_imagen/</guid>
-      <description>Review Imagen 本文是对论文 Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding 的简介 Imagen 是 Google 在22年5月发表的一篇关于文生图任务的论文。其主体框架基于 Diffusion 模型。和其他文生图（比如 DALLE-</description>
     </item>
     
   </channel>
