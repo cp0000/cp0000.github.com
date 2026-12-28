@@ -1,338 +1,416 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto">
-
+<html lang="en">
 <head>
-	<meta name="generator" content="Hugo 0.104.3" /><meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<meta name="robots" content="index, follow">
-<title>CP0000 - 一只特立独行的猪</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2">
+<meta name="theme-color" content="#222">
+<meta name="generator" content="Hexo 6.3.0">
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
 
-<meta name="description" content="">
-<meta name="author" content="">
+<link rel="stylesheet" href="/css/main.css">
+
+
+<link rel="stylesheet" href="/lib/font-awesome/css/all.min.css">
+
+<script id="hexo-configurations">
+    var NexT = window.NexT || {};
+    var CONFIG = {"hostname":"cp0000.github.io","root":"/","scheme":"Muse","version":"7.8.0","exturl":false,"sidebar":{"position":"left","display":"post","padding":18,"offset":12,"onmobile":false},"copycode":{"enable":false,"show_result":false,"style":null},"back2top":{"enable":true,"sidebar":false,"scrollpercent":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"fancybox":false,"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"algolia":{"hits":{"per_page":10},"labels":{"input_placeholder":"Search for Posts","hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found in ${time} ms"}},"localsearch":{"enable":false,"trigger":"auto","top_n_per_article":1,"unescape":false,"preload":false},"motion":{"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}}};
+  </script>
+
+  <meta property="og:type" content="website">
+<meta property="og:title" content="CP WRITINGS">
+<meta property="og:url" content="https://cp0000.github.io/index.html">
+<meta property="og:site_name" content="CP WRITINGS">
+<meta property="og:locale" content="en_US">
+<meta property="article:author" content="Pei Cheng">
+<meta name="twitter:card" content="summary">
+
 <link rel="canonical" href="https://cp0000.github.io/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.3613efbd0b1772781e8f49935e973cae632a7f61471c05b17be155505ccf87b5.css" integrity="sha256-NhPvvQsXcngej0mTXpc8rmMqf2FHHAWxe&#43;FVUFzPh7U=" rel="preload stylesheet" as="style">
-<link rel="icon" href="https://cp0000.github.io/favicon.ico">
-<link rel="icon" type="image/png" sizes="16x16" href="https://cp0000.github.io/favicon-16x16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="https://cp0000.github.io/favicon-32x32.png">
-<link rel="apple-touch-icon" href="https://cp0000.github.io/apple-touch-icon.png">
-<link rel="mask-icon" href="https://cp0000.github.io/safari-pinned-tab.svg">
-<meta name="theme-color" content="#2e2e33">
-<meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://cp0000.github.io/index.xml">
 
 
-<noscript>
-    <style>
-        #theme-toggle,
-        .top-link {
-            display: none;
-        }
+<script id="page-configurations">
+  // https://hexo.io/docs/variables.html
+  CONFIG.page = {
+    sidebar: "",
+    isHome : true,
+    isPost : false,
+    lang   : 'en'
+  };
+</script>
 
-    </style>
-    <style>
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --theme: rgb(29, 30, 32);
-                --entry: rgb(46, 46, 51);
-                --primary: rgb(218, 218, 219);
-                --secondary: rgb(155, 156, 157);
-                --tertiary: rgb(65, 66, 68);
-                --content: rgb(196, 196, 197);
-                --hljs-bg: rgb(46, 46, 51);
-                --code-bg: rgb(55, 56, 62);
-                --border: rgb(51, 51, 51);
-            }
+  <title>CP WRITINGS</title>
+  
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-63703524-1"></script>
+    <script>
+      if (CONFIG.hostname === location.hostname) {
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'UA-63703524-1');
+      }
+    </script>
 
-            .list {
-                background: var(--theme);
-            }
 
-            .list:not(.dark)::-webkit-scrollbar-track {
-                background: 0 0;
-            }
 
-            .list:not(.dark)::-webkit-scrollbar-thumb {
-                border-color: var(--theme);
-            }
-        }
 
-    </style>
+
+
+  <noscript>
+  <style>
+  .use-motion .brand,
+  .use-motion .menu-item,
+  .sidebar-inner,
+  .use-motion .post-block,
+  .use-motion .pagination,
+  .use-motion .comments,
+  .use-motion .post-header,
+  .use-motion .post-body,
+  .use-motion .collection-header { opacity: initial; }
+
+  .use-motion .site-title,
+  .use-motion .site-subtitle {
+    opacity: initial;
+    top: initial;
+  }
+
+  .use-motion .logo-line-before i { left: initial; }
+  .use-motion .logo-line-after i { right: initial; }
+  </style>
 </noscript>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-SHC2G67ZSX"></script>
-<script>
-var doNotTrack = false;
-if (!doNotTrack) {
-	window.dataLayer = window.dataLayer || [];
-	function gtag(){dataLayer.push(arguments);}
-	gtag('js', new Date());
-	gtag('config', 'G-SHC2G67ZSX', { 'anonymize_ip': false });
-}
-</script>
-<meta property="og:title" content="CP0000 - 一只特立独行的猪" />
-<meta property="og:description" content="" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://cp0000.github.io/" />
 
-<meta name="twitter:card" content="summary"/>
-<meta name="twitter:title" content="CP0000 - 一只特立独行的猪"/>
-<meta name="twitter:description" content=""/>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "CP0000 - 一只特立独行的猪",
-  "url": "https://cp0000.github.io/",
-  "description": "",
-  "thumbnailUrl": "https://cp0000.github.io/favicon.ico",
-  "sameAs": [
-      
-  ]
-}
-</script>
 </head>
 
-<body class="list" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "dark") {
-        document.body.classList.add('dark');
-    } else if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        document.body.classList.add('dark');
-    }
+<body itemscope itemtype="http://schema.org/WebPage">
+  <div class="container use-motion">
+    <div class="headband"></div>
 
-</script>
-
-<header class="header">
-    <nav class="nav">
-        <div class="logo">
-            <a href="https://cp0000.github.io/" accesskey="h" title="CP0000 - 一只特立独行的猪 (Alt + H)">CP0000 - 一只特立独行的猪</a>
-            <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                    </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="5"></circle>
-                        <line x1="12" y1="1" x2="12" y2="3"></line>
-                        <line x1="12" y1="21" x2="12" y2="23"></line>
-                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                        <line x1="1" y1="12" x2="3" y2="12"></line>
-                        <line x1="21" y1="12" x2="23" y2="12"></line>
-                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                    </svg>
-                </button>
-            </div>
-        </div>
-        <ul id="menu">
-        </ul>
-    </nav>
-</header>
-<main class="main"> 
-
-<article class="first-entry"> 
-  <header class="entry-header">
-    <h2>2026 秋
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>今年的夏天很短，中间穿插着两场台风让整个夏天没热几天，然后到了9月份，天气就突然凉下来，秋天来了。不过今天有点例外，下午下了一场秋天很少见的...</p>
+    <header class="header" itemscope itemtype="http://schema.org/WPHeader">
+      <div class="header-inner"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="Toggle navigation bar">
+      <span class="toggle-line toggle-line-first"></span>
+      <span class="toggle-line toggle-line-middle"></span>
+      <span class="toggle-line toggle-line-last"></span>
+    </div>
   </div>
-  <footer class="entry-footer"><span title='2026-09-19 00:05:59 +0800 CST'>September 19, 2026</span></footer>
-  <a class="entry-link" aria-label="post link to 2026 秋" href="https://cp0000.github.io/posts/2026_autumn/"></a>
-</article>
 
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2>Arsenal Are Champions
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>2007 年的夏天，我刚参加完高考，暑假在家无所事事，每天看看电视。有个周五的晚上，CCTV-5频道天下足球栏目里播放亨利中国行的节目。电视画面亨利...</p>
-  </div>
-  <footer class="entry-footer"><span title='2026-05-23 21:39:35 +0800 CST'>May 23, 2026</span></footer>
-  <a class="entry-link" aria-label="post link to Arsenal Are Champions" href="https://cp0000.github.io/posts/arsenal_are_champions/"></a>
-</article>
+  <div class="site-meta">
 
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2>37
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>十年 我的第一篇关于生日的文章是2015年写的，那年27岁，今年是2025年，10年过去了，现在37岁了。10年中，我每年过生日会写一篇以年纪...</p>
-  </div>
-  <footer class="entry-footer"><span title='2025-12-22 00:05:32 +0800 CST'>December 22, 2025</span></footer>
-  <a class="entry-link" aria-label="post link to 37" href="https://cp0000.github.io/posts/37/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2>Review FLUX.1 Kontext
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>src: “FLUX.1 Kontext: Flow Matching for In–Context Image Generation and Editing in Latent Space” (arXiv:2506.15742v2) 摘要 Black Forest Labs 提出一个新的生成模型：FLUX.1 Kontext。FLUX.1 Kontext 是一个面向图像...</p>
-  </div>
-  <footer class="entry-footer"><span title='2025-07-28 19:20:46 +0800 CST'>July 28, 2025</span></footer>
-  <a class="entry-link" aria-label="post link to Review FLUX.1 Kontext" href="https://cp0000.github.io/posts/review_kontext/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2>劝君更尽一杯酒，西出阳关无故人。
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>劝君更尽一杯酒，西出阳关无故人。 旺仔比我小一岁，我们从小学到高中一直在同一所学校读书。村里的小学每个年级只有一个班，我们是同班同学。班里还有...</p>
-  </div>
-  <footer class="entry-footer"><span title='2025-03-08 14:35:55 +0800 CST'>March 8, 2025</span></footer>
-  <a class="entry-link" aria-label="post link to 劝君更尽一杯酒，西出阳关无故人。" href="https://cp0000.github.io/posts/memo_about_old_friend/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2>36
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>成为孩子的父亲 2024年的年初，我们的孩子出生了，那是一个冬日的早晨，太阳非常好，阳光透过窗户洒在妈妈和宝宝的床上，在那个三九天异常寒冷的早...</p>
-  </div>
-  <footer class="entry-footer"><span title='2024-12-23 22:12:36 +0800 CST'>December 23, 2024</span></footer>
-  <a class="entry-link" aria-label="post link to 36" href="https://cp0000.github.io/posts/36/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2>review: OminiControl: Minimal and Universal Control for Diffusion Transformer
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>本文提出了一种在DiT框架下的用图像作为控制条件的图像生成框架。相较于之前的方案（比如 controlnet 等），本文的方法优点： 更加高效，注入图像条件的分支只...</p>
-  </div>
-  <footer class="entry-footer"><span title='2024-11-26 20:05:06 +0800 CST'>November 26, 2024</span></footer>
-  <a class="entry-link" aria-label="post link to review: OminiControl: Minimal and Universal Control for Diffusion Transformer" href="https://cp0000.github.io/posts/review_omnicontrol/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2>Review OmniGen: Unified Image Generation
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>OmniGen： A new diffusion model for unified image generation. OmniGen no longer requires additional modules such as ControlNet or IP-Adapter to process diverse control conditions. https://github.com/VectorSpaceLab/OmniGen https://arxiv.org/abs/2409.11340 简介 本文推出一种新的统一的文生图扩散模型：OmniGen. 相较于之前的 S...</p>
-  </div>
-  <footer class="entry-footer"><span title='2024-11-25 20:31:37 +0800 CST'>November 25, 2024</span></footer>
-  <a class="entry-link" aria-label="post link to Review OmniGen: Unified Image Generation" href="https://cp0000.github.io/posts/review_omnigen/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2>Review_VASA-1
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>VASA-1: Lifelike Audio-Driven Talking Faces Generated in Real Time https://www.microsoft.com/en-us/research/project/vasa-1/ 微软的一篇关于 talking head 的工作，叫：VASA-1。VASA-1 是利用一段音频和一张照片，生成一段该照片说话的视频。 他的核心贡献...</p>
-  </div>
-  <footer class="entry-footer"><span title='2024-05-20 19:36:57 +0800 CST'>May 20, 2024</span></footer>
-  <a class="entry-link" aria-label="post link to Review_VASA-1" href="https://cp0000.github.io/posts/review_vasa-1/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2>Review_PuLID
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>本文介绍一篇关于人脸保ID的工作 PuLID: Pure and Lightning ID Customization via Contrastive Alignment 主要的贡献在于： （1）之前的保ID方法，在底座风格模型上加入人脸ID之后，会丢失底座模型的...</p>
-  </div>
-  <footer class="entry-footer"><span title='2024-04-30 15:55:05 +0800 CST'>April 30, 2024</span></footer>
-  <a class="entry-link" aria-label="post link to Review_PuLID" href="https://cp0000.github.io/posts/review_pulid/"></a>
-</article>
-<footer class="page-footer">
-  <nav class="pagination">
-    <a class="next" href="https://cp0000.github.io/page/2/">Next&nbsp;&nbsp;»
+    <a href="/" class="brand" rel="start">
+      <span class="logo-line-before"><i></i></span>
+      <h1 class="site-title">CP WRITINGS</h1>
+      <span class="logo-line-after"><i></i></span>
     </a>
-  </nav>
-</footer>
-    </main>
+      <p class="site-subtitle" itemprop="description">一只特立独行的猪</p>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger">
+    </div>
+  </div>
+</div>
+
+
+
+
+<nav class="site-nav">
+  <ul id="menu" class="main-menu menu">
+        <li class="menu-item menu-item-home">
+
+    <a href="/" rel="section"><i class="fa fa-home fa-fw"></i>Home</a>
+
+  </li>
+        <li class="menu-item menu-item-archives">
+
+    <a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>Archives</a>
+
+  </li>
+  </ul>
+</nav>
+
+
+
+
+</div>
+    </header>
+
     
-<footer class="footer">
-    <span>CP0000</span>
-    <span>
-        Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
-        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+  <div class="back-to-top">
+    <i class="fa fa-arrow-up"></i>
+    <span>0%</span>
+  </div>
+
+
+    <main class="main">
+      <div class="main-inner">
+        <div class="content-wrap">
+          
+
+          <div class="content index posts-expand">
+            
+      
+  
+  
+  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="en">
+    <link itemprop="mainEntityOfPage" href="https://cp0000.github.io/2026/12/28/38/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.gif">
+      <meta itemprop="name" content="Pei Cheng">
+      <meta itemprop="description" content="">
     </span>
-</footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
-    </svg>
-</a>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="CP WRITINGS">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          
+            <a href="/2026/12/28/38/" class="post-title-link" itemprop="url">38</a>
+        </h2>
+
+        <div class="post-meta">
+            <span class="post-meta-item">
+              <span class="post-meta-item-icon">
+                <i class="far fa-calendar"></i>
+              </span>
+              <span class="post-meta-item-text">Posted on</span>
+              
+
+              <time title="Created: 2026-12-28 22:34:23 / Modified: 23:59:04" itemprop="dateCreated datePublished" datetime="2026-12-28T22:34:23+08:00">2026-12-28</time>
+            </span>
+
+          
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+
+      
+          <p>##人工智能</p>
+<p>2026年年初，Anthropic 发布了
+Claude4.6。这家公司最初给我的印象是热衷于造词，MCP，SKILL
+之类的概念都是他们带火的。几乎同时，开源项目
+OpenClaw在科技圈爆火，一时间大家都在搭建自己的个人助理，场面极为热闹。
+作为程序员，用大模型来辅助工作 --
+比如解读代码，实现一些函数早已是家常便饭。但在试用了claude4.6
+之后，我明显感觉到事情有了质变：它不再只是一个对话模型，也不再局限于“辅助”的角色，模型真正变得像一个代理人一样，去端到端地完成一件完整的工作。
+我用这个模型做的第一个事情，是一个支持实时录音和字幕显示的网页。Claude4.6
+在完成功能性任务上做的很好，但在接入第三方云服务 API
+时却绕了很大的弯路。具体来说，为了调通一个流式的 audio-to-text
+API，我跟它来回 debug
+了二十多轮也没解决，最后不得不回退到最初的版本，换了个 API
+才搞定。那次经历给了我两点很深的感悟： + 1.程序员的工作，正在被 AI
+替代</p>
+<p>2.AI 写出来的代码，只能靠 AI 自己去修改和 debug，人是改不动的。 现在
+Claude 已经迭代到了
+5.6。深度使用的用户能感知到，它的能力相比于年初又有了大幅的提升，新模型需要人参与其中找问题的环节大幅减少了。很多时候，只要人把问题拆解的够清楚，够原子化，大模型就能处理的很好，甚至时常给出超出我们想象力的解决方案。</p>
+<p>所以，不管今天外界怎么争论 AI
+的盈利模式，或者担忧是否存在泡沫，Coding
+模型给互联网技术从业人员带来的冲击，是前所未有的。我们技术人员过于赖以生存的编程手艺，在大模型面前被折算成了一串串
+token；那些每个深夜我们不断锤炼的编程范式，内存管理和代码可读性，在大模型面前显得有些“可笑”。现在，只需要有足够的耐心，哪怕你一句代码都不会写，也能借助大模型把想要的软件功能变成现实。</p>
+<p>程序员这个群体，本来追求的是自动化，程序化，效率第一。但现在有一个工具，在这些方面做得不输绝大多数人类程序员，那我们该怎么办？眼下，我们可以是那个拆解问题，投喂上下文、给模型下命令的人。但按照现在的演进速度，也许半年或一年后，连“下命令”这件事本身，也会变得毫无门槛。</p>
+<p>从人道主义的角度看，这其实很割裂：一方面，把人从枯燥的编码世界里解放出来，无疑是件好事——毕竟真正享受敲代码的人少之又少；；但另一方面，同样是从人道主义出发，让一个写了二十年代码的人突然面对“自己的手艺彻底作废、被机器替代”的现实，又何尝不是一种极致的残忍。
+而更残忍的是，资本是逐利的，被机器替代，意味着大量程序员将直接面临失业与收入骤降。在被这个行业深度驯化了这么多年之后，要跨出去重新就业，对每一个人来说，都是一场巨大的生理与心理双重考验。</p>
+<p>有人说这是一个对资深程序员友好的时代，早年经验加上大模型，能让产出成倍提升。这一点上我不太认同--这种判断只停留在模型当下的水平。模型仍在持续进化，迟早会接管更多复杂工作，替代掉更多的资深程序员。</p>
+<p>事情发展到今天，我相信每个从业人员都会有一些焦虑，该怎么办，能怎么办，接下来的一年半载，这可能是一场社会学运动。</p>
+<h2 id="通缩">通缩</h2>
+<p>从小到大，我们被教育是严防通货膨胀，因为这样会稀释老百姓手中的钱，钱会变得不值钱。2026年，某种程度上钱变的值钱了，有些物品的价格在下跌，我们正在经历一场通缩。通缩意味着经济衰退，但看经济报告，GDP今年还是增长了4.5%；但除了做出口的，做芯片的，个人体感上大家都过的很艰难。社会中充斥着经济不好，钱比较难赚的声音。我们过去的经验都是高增长，现在面对低增长，不增长，一会半会确实不知道要怎么办才好。
+AI 会帮我们解决这个问题吗，我觉得不会，AI
+甚至会带来更大的通缩。因为AI消除了很多人的工作，导致收入降低，预期同时AI目前来看并没有带来增长，也没有带来收入，这就会带来消费下降，进而进一步带来通缩。
+作为一个普通人，要如何在通缩环境下生存，大模型会告诉你通缩期间，不要投资，不要负债，不要辞职。个人经验而言，不要刷新闻，不要看短视频，做一只鸵鸟把这些负面消息屏蔽掉，该干嘛干嘛就好。</p>
+<h2 id="瞬间">瞬间</h2>
+<p>生活中有一些瞬间值得记录，最难忘的是和小朋友一起泡澡，他给我洗脸，这种喜悦可以很久。</p>
+<p>今年去大师赛看了半天球，把网球作为一项爱好很多年了，今年第一次去现场看球，体验挺不错的。在工作日看球，身边的观众看起来年纪也不小，这种自由感很难得。</p>
+<p>还去了一趟黄山，泾县附近，把安徽南部走了一遍，作为一个安徽人，去那边还是有一点亲切感，皖南的山水很美。去了桃花潭，虽然景色比较普通和简单，但有了诗歌的加持，体验感会有一些不同。</p>
+<p>节假日还去了江苏浙江一些地方，有很有文化底蕴的南浔古镇，一个和近代史很有关联，很富饶的地方。扬州也挺不错的，瘦西湖里面建筑挺好看，扬州的茶也不错。</p>
+<p>活到38，有时候会觉得人生很多事情已经定型了，要做出一些改变，自己会有不适感；而现实是机会也没那么多。有些时候，我思考问题过于终局思维，走一步看一步，动态规划才是事物发展的规律。接下来的日子里，随机而动，心态轻松一点去生活吧。</p>
+
+      
+    </div>
+
+    
+    
+    
+      <footer class="post-footer">
+        <div class="post-eof"></div>
+      </footer>
+  </article>
+  
+  
+  
+
+
+  
+  <nav class="pagination">
+    <span class="page-number current">1</span><a class="page-number" href="/page/2/">2</a><span class="space">&hellip;</span><a class="page-number" href="/page/85/">85</a><a class="extend next" rel="next" href="/page/2/"><i class="fa fa-angle-right" aria-label="Next page"></i></a>
+  </nav>
+
+
+
+          </div>
+          
 
 <script>
-    let menu = document.getElementById('menu')
-    if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
-        }
+  window.addEventListener('tabs:register', () => {
+    let { activeClass } = CONFIG.comments;
+    if (CONFIG.comments.storage) {
+      activeClass = localStorage.getItem('comments_active') || activeClass;
     }
-
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener("click", function (e) {
-            e.preventDefault();
-            var id = this.getAttribute("href").substr(1);
-            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
-                    behavior: "smooth"
-                });
-            } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
-            }
-            if (id === "top") {
-                history.replaceState(null, null, " ");
-            } else {
-                history.pushState(null, null, `#${id}`);
-            }
-        });
+    if (activeClass) {
+      let activeTab = document.querySelector(`a[href="#comment-${activeClass}"]`);
+      if (activeTab) {
+        activeTab.click();
+      }
+    }
+  });
+  if (CONFIG.comments.storage) {
+    window.addEventListener('tabs:click', event => {
+      if (!event.target.matches('.tabs-comment .tab-content .tab-pane')) return;
+      let commentClass = event.target.classList[1];
+      localStorage.setItem('comments_active', commentClass);
     });
-
+  }
 </script>
-<script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
-        }
-    };
 
-</script>
-<script>
-    document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
-            localStorage.setItem("pref-theme", 'light');
-        } else {
-            document.body.classList.add('dark');
-            localStorage.setItem("pref-theme", 'dark');
-        }
-    })
+        </div>
+          
+  
+  <div class="toggle sidebar-toggle">
+    <span class="toggle-line toggle-line-first"></span>
+    <span class="toggle-line toggle-line-middle"></span>
+    <span class="toggle-line toggle-line-last"></span>
+  </div>
 
-</script>
+  <aside class="sidebar">
+    <div class="sidebar-inner">
+
+      <ul class="sidebar-nav motion-element">
+        <li class="sidebar-nav-toc">
+          Table of Contents
+        </li>
+        <li class="sidebar-nav-overview">
+          Overview
+        </li>
+      </ul>
+
+      <!--noindex-->
+      <div class="post-toc-wrap sidebar-panel">
+      </div>
+      <!--/noindex-->
+
+      <div class="site-overview-wrap sidebar-panel">
+        <div class="site-author motion-element" itemprop="author" itemscope itemtype="http://schema.org/Person">
+  <p class="site-author-name" itemprop="name">Pei Cheng</p>
+  <div class="site-description" itemprop="description"></div>
+</div>
+<div class="site-state-wrap motion-element">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+          <a href="/archives/">
+        
+          <span class="site-state-item-count">85</span>
+          <span class="site-state-item-name">posts</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+        <span class="site-state-item-count">5</span>
+        <span class="site-state-item-name">categories</span>
+      </div>
+      <div class="site-state-item site-state-tags">
+        <span class="site-state-item-count">5</span>
+        <span class="site-state-item-name">tags</span>
+      </div>
+  </nav>
+</div>
+
+
+
+      </div>
+
+    </div>
+  </aside>
+  <div id="sidebar-dimmer"></div>
+
+
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        
+
+        
+
+<div class="copyright">
+  
+  &copy; 
+  <span itemprop="copyrightYear">2026</span>
+  <span class="with-love">
+    <i class="fa fa-heart"></i>
+  </span>
+  <span class="author" itemprop="copyrightHolder">Pei Cheng</span>
+</div>
+  <div class="powered-by">Powered by <a href="https://hexo.io/" class="theme-link" rel="noopener" target="_blank">Hexo</a> & <a href="https://muse.theme-next.org/" class="theme-link" rel="noopener" target="_blank">NexT.Muse</a>
+  </div>
+
+        
+
+
+
+
+
+
+
+
+      </div>
+    </footer>
+  </div>
+
+  
+  <script src="/lib/anime.min.js"></script>
+  <script src="/lib/velocity/velocity.min.js"></script>
+  <script src="/lib/velocity/velocity.ui.min.js"></script>
+
+<script src="/js/utils.js"></script>
+
+<script src="/js/motion.js"></script>
+
+
+<script src="/js/schemes/muse.js"></script>
+
+
+<script src="/js/next-boot.js"></script>
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+  
+
 </body>
-
 </html>

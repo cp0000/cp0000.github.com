@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2">
+<meta name="theme-color" content="#222">
+<meta name="generator" content="Hexo 6.3.0">
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+<link rel="stylesheet" href="/lib/font-awesome/css/all.min.css">
+
+<script id="hexo-configurations">
+    var NexT = window.NexT || {};
+    var CONFIG = {"hostname":"cp0000.github.io","root":"/","scheme":"Muse","version":"7.8.0","exturl":false,"sidebar":{"position":"left","display":"post","padding":18,"offset":12,"onmobile":false},"copycode":{"enable":false,"show_result":false,"style":null},"back2top":{"enable":true,"sidebar":false,"scrollpercent":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"fancybox":false,"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"algolia":{"hits":{"per_page":10},"labels":{"input_placeholder":"Search for Posts","hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found in ${time} ms"}},"localsearch":{"enable":false,"trigger":"auto","top_n_per_article":1,"unescape":false,"preload":false},"motion":{"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}}};
+  </script>
+
+  <meta name="description" content="##人工智能 2026年年初，Anthropic 发布了 Claude4.6。这家公司最初给我的印象是热衷于造词，MCP，SKILL 之类的概念都是他们带火的。几乎同时，开源项目 OpenClaw在科技圈爆火，一时间大家都在搭建自己的个人助理，场面极为热闹。 作为程序员，用大模型来辅助工作 -- 比如解读代码，实现一些函数早已是家常便饭。但在试用了claude4.6 之后，我明显感觉到事情有了质变">
+<meta property="og:type" content="article">
+<meta property="og:title" content="38">
+<meta property="og:url" content="https://cp0000.github.io/2026/12/28/38/index.html">
+<meta property="og:site_name" content="CP WRITINGS">
+<meta property="og:description" content="##人工智能 2026年年初，Anthropic 发布了 Claude4.6。这家公司最初给我的印象是热衷于造词，MCP，SKILL 之类的概念都是他们带火的。几乎同时，开源项目 OpenClaw在科技圈爆火，一时间大家都在搭建自己的个人助理，场面极为热闹。 作为程序员，用大模型来辅助工作 -- 比如解读代码，实现一些函数早已是家常便饭。但在试用了claude4.6 之后，我明显感觉到事情有了质变">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2026-12-28T14:34:23.000Z">
+<meta property="article:modified_time" content="2026-12-28T15:59:04.882Z">
+<meta property="article:author" content="Pei Cheng">
+<meta name="twitter:card" content="summary">
+
+<link rel="canonical" href="https://cp0000.github.io/2026/12/28/38/">
+
+
+<script id="page-configurations">
+  // https://hexo.io/docs/variables.html
+  CONFIG.page = {
+    sidebar: "",
+    isHome : false,
+    isPost : true,
+    lang   : 'en'
+  };
+</script>
+
+  <title>38 | CP WRITINGS</title>
+  
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-63703524-1"></script>
+    <script>
+      if (CONFIG.hostname === location.hostname) {
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'UA-63703524-1');
+      }
+    </script>
+
+
+
+
+
+
+  <noscript>
+  <style>
+  .use-motion .brand,
+  .use-motion .menu-item,
+  .sidebar-inner,
+  .use-motion .post-block,
+  .use-motion .pagination,
+  .use-motion .comments,
+  .use-motion .post-header,
+  .use-motion .post-body,
+  .use-motion .collection-header { opacity: initial; }
+
+  .use-motion .site-title,
+  .use-motion .site-subtitle {
+    opacity: initial;
+    top: initial;
+  }
+
+  .use-motion .logo-line-before i { left: initial; }
+  .use-motion .logo-line-after i { right: initial; }
+  </style>
+</noscript>
+
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage">
+  <div class="container use-motion">
+    <div class="headband"></div>
+
+    <header class="header" itemscope itemtype="http://schema.org/WPHeader">
+      <div class="header-inner"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="Toggle navigation bar">
+      <span class="toggle-line toggle-line-first"></span>
+      <span class="toggle-line toggle-line-middle"></span>
+      <span class="toggle-line toggle-line-last"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <span class="logo-line-before"><i></i></span>
+      <h1 class="site-title">CP WRITINGS</h1>
+      <span class="logo-line-after"><i></i></span>
+    </a>
+      <p class="site-subtitle" itemprop="description">一只特立独行的猪</p>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger">
+    </div>
+  </div>
+</div>
+
+
+
+
+<nav class="site-nav">
+  <ul id="menu" class="main-menu menu">
+        <li class="menu-item menu-item-home">
+
+    <a href="/" rel="section"><i class="fa fa-home fa-fw"></i>Home</a>
+
+  </li>
+        <li class="menu-item menu-item-archives">
+
+    <a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>Archives</a>
+
+  </li>
+  </ul>
+</nav>
+
+
+
+
+</div>
+    </header>
+
+    
+  <div class="back-to-top">
+    <i class="fa fa-arrow-up"></i>
+    <span>0%</span>
+  </div>
+
+
+    <main class="main">
+      <div class="main-inner">
+        <div class="content-wrap">
+          
+
+          <div class="content post posts-expand">
+            
+
+    
+  
+  
+  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="en">
+    <link itemprop="mainEntityOfPage" href="https://cp0000.github.io/2026/12/28/38/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.gif">
+      <meta itemprop="name" content="Pei Cheng">
+      <meta itemprop="description" content="">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="CP WRITINGS">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          38
+        </h1>
+
+        <div class="post-meta">
+            <span class="post-meta-item">
+              <span class="post-meta-item-icon">
+                <i class="far fa-calendar"></i>
+              </span>
+              <span class="post-meta-item-text">Posted on</span>
+              
+
+              <time title="Created: 2026-12-28 22:34:23 / Modified: 23:59:04" itemprop="dateCreated datePublished" datetime="2026-12-28T22:34:23+08:00">2026-12-28</time>
+            </span>
+
+          
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+
+      
+        <p>##人工智能</p>
+<p>2026年年初，Anthropic 发布了
+Claude4.6。这家公司最初给我的印象是热衷于造词，MCP，SKILL
+之类的概念都是他们带火的。几乎同时，开源项目
+OpenClaw在科技圈爆火，一时间大家都在搭建自己的个人助理，场面极为热闹。
+作为程序员，用大模型来辅助工作 --
+比如解读代码，实现一些函数早已是家常便饭。但在试用了claude4.6
+之后，我明显感觉到事情有了质变：它不再只是一个对话模型，也不再局限于“辅助”的角色，模型真正变得像一个代理人一样，去端到端地完成一件完整的工作。
+我用这个模型做的第一个事情，是一个支持实时录音和字幕显示的网页。Claude4.6
+在完成功能性任务上做的很好，但在接入第三方云服务 API
+时却绕了很大的弯路。具体来说，为了调通一个流式的 audio-to-text
+API，我跟它来回 debug
+了二十多轮也没解决，最后不得不回退到最初的版本，换了个 API
+才搞定。那次经历给了我两点很深的感悟： + 1.程序员的工作，正在被 AI
+替代</p>
+<p>2.AI 写出来的代码，只能靠 AI 自己去修改和 debug，人是改不动的。 现在
+Claude 已经迭代到了
+5.6。深度使用的用户能感知到，它的能力相比于年初又有了大幅的提升，新模型需要人参与其中找问题的环节大幅减少了。很多时候，只要人把问题拆解的够清楚，够原子化，大模型就能处理的很好，甚至时常给出超出我们想象力的解决方案。</p>
+<p>所以，不管今天外界怎么争论 AI
+的盈利模式，或者担忧是否存在泡沫，Coding
+模型给互联网技术从业人员带来的冲击，是前所未有的。我们技术人员过于赖以生存的编程手艺，在大模型面前被折算成了一串串
+token；那些每个深夜我们不断锤炼的编程范式，内存管理和代码可读性，在大模型面前显得有些“可笑”。现在，只需要有足够的耐心，哪怕你一句代码都不会写，也能借助大模型把想要的软件功能变成现实。</p>
+<p>程序员这个群体，本来追求的是自动化，程序化，效率第一。但现在有一个工具，在这些方面做得不输绝大多数人类程序员，那我们该怎么办？眼下，我们可以是那个拆解问题，投喂上下文、给模型下命令的人。但按照现在的演进速度，也许半年或一年后，连“下命令”这件事本身，也会变得毫无门槛。</p>
+<p>从人道主义的角度看，这其实很割裂：一方面，把人从枯燥的编码世界里解放出来，无疑是件好事——毕竟真正享受敲代码的人少之又少；；但另一方面，同样是从人道主义出发，让一个写了二十年代码的人突然面对“自己的手艺彻底作废、被机器替代”的现实，又何尝不是一种极致的残忍。
+而更残忍的是，资本是逐利的，被机器替代，意味着大量程序员将直接面临失业与收入骤降。在被这个行业深度驯化了这么多年之后，要跨出去重新就业，对每一个人来说，都是一场巨大的生理与心理双重考验。</p>
+<p>有人说这是一个对资深程序员友好的时代，早年经验加上大模型，能让产出成倍提升。这一点上我不太认同--这种判断只停留在模型当下的水平。模型仍在持续进化，迟早会接管更多复杂工作，替代掉更多的资深程序员。</p>
+<p>事情发展到今天，我相信每个从业人员都会有一些焦虑，该怎么办，能怎么办，接下来的一年半载，这可能是一场社会学运动。</p>
+<h2 id="通缩">通缩</h2>
+<p>从小到大，我们被教育是严防通货膨胀，因为这样会稀释老百姓手中的钱，钱会变得不值钱。2026年，某种程度上钱变的值钱了，有些物品的价格在下跌，我们正在经历一场通缩。通缩意味着经济衰退，但看经济报告，GDP今年还是增长了4.5%；但除了做出口的，做芯片的，个人体感上大家都过的很艰难。社会中充斥着经济不好，钱比较难赚的声音。我们过去的经验都是高增长，现在面对低增长，不增长，一会半会确实不知道要怎么办才好。
+AI 会帮我们解决这个问题吗，我觉得不会，AI
+甚至会带来更大的通缩。因为AI消除了很多人的工作，导致收入降低，预期同时AI目前来看并没有带来增长，也没有带来收入，这就会带来消费下降，进而进一步带来通缩。
+作为一个普通人，要如何在通缩环境下生存，大模型会告诉你通缩期间，不要投资，不要负债，不要辞职。个人经验而言，不要刷新闻，不要看短视频，做一只鸵鸟把这些负面消息屏蔽掉，该干嘛干嘛就好。</p>
+<h2 id="瞬间">瞬间</h2>
+<p>生活中有一些瞬间值得记录，最难忘的是和小朋友一起泡澡，他给我洗脸，这种喜悦可以很久。</p>
+<p>今年去大师赛看了半天球，把网球作为一项爱好很多年了，今年第一次去现场看球，体验挺不错的。在工作日看球，身边的观众看起来年纪也不小，这种自由感很难得。</p>
+<p>还去了一趟黄山，泾县附近，把安徽南部走了一遍，作为一个安徽人，去那边还是有一点亲切感，皖南的山水很美。去了桃花潭，虽然景色比较普通和简单，但有了诗歌的加持，体验感会有一些不同。</p>
+<p>节假日还去了江苏浙江一些地方，有很有文化底蕴的南浔古镇，一个和近代史很有关联，很富饶的地方。扬州也挺不错的，瘦西湖里面建筑挺好看，扬州的茶也不错。</p>
+<p>活到38，有时候会觉得人生很多事情已经定型了，要做出一些改变，自己会有不适感；而现实是机会也没那么多。有些时候，我思考问题过于终局思维，走一步看一步，动态规划才是事物发展的规律。接下来的日子里，随机而动，心态轻松一点去生活吧。</p>
+
+    </div>
+
+    
+    
+    
+
+      <footer class="post-footer">
+
+        
+
+
+        
+    <div class="post-nav">
+      <div class="post-nav-item">
+    <a href="/2022/10/26/understanding-diffusion-models/" rel="prev" title="understanding_diffusion_models">
+      <i class="fa fa-chevron-left"></i> understanding_diffusion_models
+    </a></div>
+      <div class="post-nav-item"></div>
+    </div>
+      </footer>
+    
+  </article>
+  
+  
+  
+
+
+
+          </div>
+          
+
+<script>
+  window.addEventListener('tabs:register', () => {
+    let { activeClass } = CONFIG.comments;
+    if (CONFIG.comments.storage) {
+      activeClass = localStorage.getItem('comments_active') || activeClass;
+    }
+    if (activeClass) {
+      let activeTab = document.querySelector(`a[href="#comment-${activeClass}"]`);
+      if (activeTab) {
+        activeTab.click();
+      }
+    }
+  });
+  if (CONFIG.comments.storage) {
+    window.addEventListener('tabs:click', event => {
+      if (!event.target.matches('.tabs-comment .tab-content .tab-pane')) return;
+      let commentClass = event.target.classList[1];
+      localStorage.setItem('comments_active', commentClass);
+    });
+  }
+</script>
+
+        </div>
+          
+  
+  <div class="toggle sidebar-toggle">
+    <span class="toggle-line toggle-line-first"></span>
+    <span class="toggle-line toggle-line-middle"></span>
+    <span class="toggle-line toggle-line-last"></span>
+  </div>
+
+  <aside class="sidebar">
+    <div class="sidebar-inner">
+
+      <ul class="sidebar-nav motion-element">
+        <li class="sidebar-nav-toc">
+          Table of Contents
+        </li>
+        <li class="sidebar-nav-overview">
+          Overview
+        </li>
+      </ul>
+
+      <!--noindex-->
+      <div class="post-toc-wrap sidebar-panel">
+          <div class="post-toc motion-element"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%80%9A%E7%BC%A9"><span class="nav-number">1.</span> <span class="nav-text">通缩</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%9E%AC%E9%97%B4"><span class="nav-number">2.</span> <span class="nav-text">瞬间</span></a></li></ol></div>
+      </div>
+      <!--/noindex-->
+
+      <div class="site-overview-wrap sidebar-panel">
+        <div class="site-author motion-element" itemprop="author" itemscope itemtype="http://schema.org/Person">
+  <p class="site-author-name" itemprop="name">Pei Cheng</p>
+  <div class="site-description" itemprop="description"></div>
+</div>
+<div class="site-state-wrap motion-element">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+          <a href="/archives/">
+        
+          <span class="site-state-item-count">85</span>
+          <span class="site-state-item-name">posts</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+        <span class="site-state-item-count">5</span>
+        <span class="site-state-item-name">categories</span>
+      </div>
+      <div class="site-state-item site-state-tags">
+        <span class="site-state-item-count">5</span>
+        <span class="site-state-item-name">tags</span>
+      </div>
+  </nav>
+</div>
+
+
+
+      </div>
+
+    </div>
+  </aside>
+  <div id="sidebar-dimmer"></div>
+
+
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        
+
+        
+
+<div class="copyright">
+  
+  &copy; 
+  <span itemprop="copyrightYear">2026</span>
+  <span class="with-love">
+    <i class="fa fa-heart"></i>
+  </span>
+  <span class="author" itemprop="copyrightHolder">Pei Cheng</span>
+</div>
+  <div class="powered-by">Powered by <a href="https://hexo.io/" class="theme-link" rel="noopener" target="_blank">Hexo</a> & <a href="https://muse.theme-next.org/" class="theme-link" rel="noopener" target="_blank">NexT.Muse</a>
+  </div>
+
+        
+
+
+
+
+
+
+
+
+      </div>
+    </footer>
+  </div>
+
+  
+  <script src="/lib/anime.min.js"></script>
+  <script src="/lib/velocity/velocity.min.js"></script>
+  <script src="/lib/velocity/velocity.ui.min.js"></script>
+
+<script src="/js/utils.js"></script>
+
+<script src="/js/motion.js"></script>
+
+
+<script src="/js/schemes/muse.js"></script>
+
+
+<script src="/js/next-boot.js"></script>
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+  
+
+</body>
+</html>
